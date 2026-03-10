@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260310001503_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260310001503_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309235440_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309235440_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309234444_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309234444_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309211457_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309211457_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\entities\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:entities\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\entities\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:entities\\grades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309194825_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309194825_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\configurations\\assignmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:configurations\\assignmentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173415_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309173415_assignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173158_asignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260309173158_asignment2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|c:\\api\\myfirstrestfullapi\\assignmentnumber2\\configurations\\courseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8C5E91-BDC4-475F-B32F-155312717A2A}|AssignmentNumber2.csproj|solutionrelative:configurations\\courseconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260310001503_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260310001503_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260310001503_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260310001503_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260310001503_assignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:15:04.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260309235440_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309235440_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309235440_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309235440_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309235440_assignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:54:40.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260309234444_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309234444_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309234444_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309234444_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309234444_assignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T23:44:44.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260309211457_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309211457_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309211457_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309211457_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309211457_assignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T21:14:57.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Grades.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Grades.cs",
+              "RelativeDocumentMoniker": "Entities\\Grades.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Grades.cs",
+              "RelativeToolTip": "Entities\\Grades.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:53:40.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260309194825_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309194825_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309194825_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309194825_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309194825_assignment2.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T19:48:25.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260309173415_assignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173415_assignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309173415_assignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173415_assignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309173415_assignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T17:34:15.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260309173158_asignment2.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173158_asignment2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260309173158_asignment2.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Migrations\\20260309173158_asignment2.cs",
+              "RelativeToolTip": "Migrations\\20260309173158_asignment2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T17:31:58.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CourseConfiguration.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Configurations\\CourseConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\CourseConfiguration.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Configurations\\CourseConfiguration.cs",
+              "RelativeToolTip": "Configurations\\CourseConfiguration.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T17:17:00.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Entities\\Course.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Course.cs",
+              "RelativeToolTip": "Entities\\Course.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T13:48:00.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AssignmentConfiguration.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Configurations\\AssignmentConfiguration.cs",
+              "RelativeDocumentMoniker": "Configurations\\AssignmentConfiguration.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Configurations\\AssignmentConfiguration.cs",
+              "RelativeToolTip": "Configurations\\AssignmentConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:26:27.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Assignment.cs",
+              "RelativeDocumentMoniker": "Entities\\Assignment.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Entities\\Assignment.cs",
+              "RelativeToolTip": "Entities\\Assignment.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T22:25:41.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\API\\myfirstrestfullApi\\AssignmentNumber2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAzwOkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T21:46:12.463Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
