@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Assignment3\\UniversitySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|c:\\assignment3\\universitysystem\\university.api\\autofac\\controllersmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|solutionrelative:university.api\\autofac\\controllersmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|c:\\assignment3\\universitysystem\\university.core\\autofac\\servicemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|solutionrelative:university.core\\autofac\\servicemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|c:\\assignment3\\universitysystem\\university.data\\autofac\\repositorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|solutionrelative:university.data\\autofac\\repositorymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|c:\\assignment3\\universitysystem\\university.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|solutionrelative:university.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|c:\\assignment3\\universitysystem\\university.core\\university.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|solutionrelative:university.core\\university.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|c:\\assignment3\\universitysystem\\university.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C749D5A3-CAB8-4603-910E-F2C038B13D51}|University.API\\University.API.csproj|solutionrelative:university.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|c:\\assignment3\\universitysystem\\university.core\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|solutionrelative:university.core\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|c:\\assignment3\\universitysystem\\university.data\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|solutionrelative:university.data\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|c:\\assignment3\\universitysystem\\university.core\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|solutionrelative:university.core\\services\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|c:\\assignment3\\universitysystem\\university.core\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C247C1-CAB8-4E16-9B19-03D042E82EEC}|University.Core\\University.Core.csproj|solutionrelative:university.core\\dtos\\studentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|c:\\assignment3\\universitysystem\\university.data\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D822FF-C249-41D0-8C80-F616973825B0}|University.Data\\University.Data.csproj|solutionrelative:university.data\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "University.Core",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Core\\University.Core.csproj",
+              "RelativeDocumentMoniker": "University.Core\\University.Core.csproj",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Core\\University.Core.csproj",
+              "RelativeToolTip": "University.Core\\University.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T21:41:42.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControllersModule.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.API\\Autofac\\ControllersModule.cs",
+              "RelativeDocumentMoniker": "University.API\\Autofac\\ControllersModule.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.API\\Autofac\\ControllersModule.cs",
+              "RelativeToolTip": "University.API\\Autofac\\ControllersModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:31:13.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServiceModule.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Core\\Autofac\\ServiceModule.cs",
+              "RelativeDocumentMoniker": "University.Core\\Autofac\\ServiceModule.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Core\\Autofac\\ServiceModule.cs",
+              "RelativeToolTip": "University.Core\\Autofac\\ServiceModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:26:41.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepositoryModule.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Data\\Autofac\\RepositoryModule.cs",
+              "RelativeDocumentMoniker": "University.Data\\Autofac\\RepositoryModule.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Data\\Autofac\\RepositoryModule.cs",
+              "RelativeToolTip": "University.Data\\Autofac\\RepositoryModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T21:17:28.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Data\\Repositories\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "University.Data\\Repositories\\IStudentRepository.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Data\\Repositories\\IStudentRepository.cs",
+              "RelativeToolTip": "University.Data\\Repositories\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:54:07.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Data\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "University.Data\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Data\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "University.Data\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:48:34.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Core\\Services\\IStudentService.cs",
+              "RelativeDocumentMoniker": "University.Core\\Services\\IStudentService.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Core\\Services\\IStudentService.cs",
+              "RelativeToolTip": "University.Core\\Services\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:47:43.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentDto.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Core\\DTOs\\StudentDto.cs",
+              "RelativeDocumentMoniker": "University.Core\\DTOs\\StudentDto.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Core\\DTOs\\StudentDto.cs",
+              "RelativeToolTip": "University.Core\\DTOs\\StudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:47:13.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.Core\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "University.Core\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.Core\\Services\\StudentService.cs",
+              "RelativeToolTip": "University.Core\\Services\\StudentService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAYwCsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:42:33.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.API\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "University.API\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.API\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "University.API\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAuwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:40:03.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Assignment3\\UniversitySystem\\University.API\\Program.cs",
+              "RelativeDocumentMoniker": "University.API\\Program.cs",
+              "ToolTip": "C:\\Assignment3\\UniversitySystem\\University.API\\Program.cs",
+              "RelativeToolTip": "University.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:08:36.138Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

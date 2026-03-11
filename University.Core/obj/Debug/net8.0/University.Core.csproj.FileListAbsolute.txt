@@ -1,0 +1,17 @@
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Core.deps.json
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Core.dll
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Core.pdb
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Data.dll
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Data.pdb
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.csproj.AssemblyReference.cache
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.AssemblyInfoInputs.cache
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.AssemblyInfo.cs
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.csproj.CoreCompileInputs.cache
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\Universi.31CA1AD5.Up2Date
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.dll
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\refint\University.Core.dll
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.pdb
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\ref\University.Core.dll
+C:\Assignment3\UniversitySystem\University.Core\bin\Debug\net8.0\University.Core.runtimeconfig.json
+C:\Assignment3\UniversitySystem\University.Core\obj\Debug\net8.0\University.Core.genruntimeconfig.cache
