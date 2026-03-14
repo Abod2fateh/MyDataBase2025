@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vhRZ81eLu/8=",
+  "dgSpecHash": "pjpBi1c0+PY=",
   "success": true,
-  "projectFilePath": "C:\\Assignment3\\UniversitySystem\\University.API\\University.API.csproj",
+  "projectFilePath": "C:\\Assignment4\\MyDataBase2025\\University.API\\University.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\User\\.nuget\\packages\\autofac\\9.0.0\\autofac.9.0.0.nupkg.sha512",
     "C:\\Users\\User\\.nuget\\packages\\autofac.extensions.dependencyinjection\\10.0.0\\autofac.extensions.dependencyinjection.10.0.0.nupkg.sha512",

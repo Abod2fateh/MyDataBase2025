@@ -4807,11 +4807,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Assignment3\\UniversitySystem\\University.Data\\University.Data.csproj",
+      "projectUniqueName": "C:\\Assignment4\\MyDataBase2025\\University.Data\\University.Data.csproj",
       "projectName": "University.Data",
-      "projectPath": "C:\\Assignment3\\UniversitySystem\\University.Data\\University.Data.csproj",
+      "projectPath": "C:\\Assignment4\\MyDataBase2025\\University.Data\\University.Data.csproj",
       "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "C:\\Assignment3\\UniversitySystem\\University.Data\\obj\\",
+      "outputPath": "C:\\Assignment4\\MyDataBase2025\\University.Data\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -3,7 +3,7 @@ using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using University.Data;
+using University.Data.Context;
 
 #nullable disable
 
@@ -31,7 +31,7 @@ namespace University.Data.Migrations
 
                     b.Property<string>("Email")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasColumnType("nvarchar(450)");
 
                     b.Property<string>("Name")
                         .IsRequired()
@@ -39,7 +39,48 @@ namespace University.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("students");
+                    b.HasIndex("Email")
+                        .IsUnique();
+
+                    b.ToTable("Student", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Email = "ismaeel.moussa1@gmail.com",
+                            Name = "Ismaeel-Moussa"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Email = "fatehabdalsalam@gmail.com",
+                            Name = "Abdulsalam-Fateh"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Email = "aeter520@gmail.com",
+                            Name = "Ahmad-Thaer-Ater"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Email = "ihababuwardah@gmail.com",
+                            Name = "Ihap-Abuwarda"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Email = "mohamadrimi12345@gmail.com",
+                            Name = "Muhammed-Elrimi"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Email = "wasemalhariri13@gmail.com",
+                            Name = "Wasem-Alhariri"
+                        });
                 });
 #pragma warning restore 612, 618
         }

@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("University.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58738f4dbff95036d50f36adf813f9dfdc72ce22")]
 [assembly: System.Reflection.AssemblyProductAttribute("University.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("University.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3,7 +3,7 @@ using Autofac.Extensions.DependencyInjection;
 using Microsoft.EntityFrameworkCore;
 using University.Core.Autofac;
 using University.Data.Autofac;
-using University.Data;
+using University.Data.Context;
 
 
 
