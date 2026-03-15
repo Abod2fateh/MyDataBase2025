@@ -15,5 +15,6 @@ namespace University.Data.Repositories
         void Update(Student student);
         void Delete(Student student);
         void SaveChanges();
+        bool IsExistEmail(string email, int? id = null);
     }
 }

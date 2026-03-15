@@ -47,19 +47,39 @@ namespace University.Data.Repositories
                 throw new ArgumentNullException(nameof(student));
             _context.Students.Remove(student);
         }
+
         public void SaveChanges()
         {
             _context.SaveChanges();
         }
 
+        public bool IsExistEmail(string email, int? id = null)
+        {
+            if (id != null)
+            {
+                var existingEmail = _context.Students
+                    .Where(s => s.Email == email && s.Id != id).FirstOrDefault();
+                if (existingEmail == null)
+                    return false;
+                return true;
+            }
 
-
-
-
-
-
+            var existingEmailWithoutId = _context.Students
+                    .Where(s => s.Email == email).FirstOrDefault();
+            if (existingEmailWithoutId == null)
+                return false;
+            return true;
+        }
     }
 
-    }
+
+
+
+
+
+
+}
+
+    
 
 

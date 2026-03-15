@@ -11,8 +11,8 @@ using University.Data.Context;
 namespace University.Data.Migrations
 {
     [DbContext(typeof(UniversityDbContext))]
-    [Migration("20260313231332_ass")]
-    partial class ass
+    [Migration("20260314005924_initialcreate")]
+    partial class initialcreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -23,6 +23,59 @@ namespace University.Data.Migrations
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
+
+            modelBuilder.Entity("University.Data.Entities.Course", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int")
+                        .HasColumnName("CourseId");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("Credit")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Course", (string)null);
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Credit = 1,
+                            Name = "C#"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Credit = 5,
+                            Name = "Sql"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Credit = 6,
+                            Name = "Entity"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Credit = 8,
+                            Name = "Api"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Credit = 4,
+                            Name = "OOP"
+                        });
+                });
 
             modelBuilder.Entity("University.Data.Entities.Student", b =>
                 {

@@ -1,6 +1,8 @@
 using Autofac;
 using Autofac.Extensions.DependencyInjection;
 using Microsoft.EntityFrameworkCore;
+using Serilog;
+using University.API.Autofac;
 using University.Core.Autofac;
 using University.Data.Autofac;
 using University.Data.Context;
@@ -9,6 +11,13 @@ using University.Data.Context;
 
 
 var builder = WebApplication.CreateBuilder(args);
+// Logger
+Log.Logger = new LoggerConfiguration()
+    .MinimumLevel.Information()
+    .WriteTo.File("Logs/log-.txt", rollingInterval: RollingInterval.Day)
+    .CreateLogger();
+builder.Host.UseSerilog();
+
 
 builder.Services.AddDbContext<UniversityDbContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
@@ -19,7 +28,9 @@ builder.Host.ConfigureContainer<ContainerBuilder>(container =>
 {
     container.RegisterModule<RepositoryModule>();
     container.RegisterModule<ServiceModule>();
+   // container.RegisterModule<ControllersModule>();
 });
+
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

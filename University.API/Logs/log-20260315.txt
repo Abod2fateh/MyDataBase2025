@@ -1,0 +1,483 @@
+2026-03-15 12:50:47.497 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:50:47.564 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:50:47.751 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:50:47.752 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:50:47.752 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:50:48.464 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 12:50:48.693 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 231.6203ms
+2026-03-15 12:50:48.702 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 12:50:48.818 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 115.1714ms
+2026-03-15 12:50:48.860 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 12:50:48.861 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 12:50:48.900 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 38.6229ms
+2026-03-15 12:50:48.901 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 12:50:48.902 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.1267ms
+2026-03-15 12:50:48.902 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 12:50:48.912 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 12:50:48.918 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 12:50:48.918 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 0.7743ms
+2026-03-15 12:50:48.918 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 12:50:48.921 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 2.2348ms
+2026-03-15 12:50:48.941 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 81.3912ms
+2026-03-15 12:50:48.993 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 80.6265ms
+2026-03-15 12:50:49.056 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 153.3516ms
+2026-03-15 12:50:49.501 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 12:50:49.517 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 12:50:49.524 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 23.2307ms
+2026-03-15 12:51:42.322 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:51:42.435 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:51:42.511 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 12:51:42.663 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:51:42.664 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:51:42.664 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:51:42.991 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 480.6457ms
+2026-03-15 12:51:43.041 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 12:51:43.048 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 12:51:43.049 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 12:51:43.049 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 12:51:43.050 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.3917ms
+2026-03-15 12:51:43.051 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 12:51:43.065 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 12:51:43.070 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 4.3305ms
+2026-03-15 12:51:43.070 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 21.9759ms
+2026-03-15 12:51:43.070 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 12:51:43.071 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 0.6077ms
+2026-03-15 12:51:43.076 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 25.6614ms
+2026-03-15 12:51:43.089 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 48.7203ms
+2026-03-15 12:51:43.175 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 125.5682ms
+2026-03-15 12:51:43.572 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 12:51:43.586 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 12:51:43.591 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 19.209ms
+2026-03-15 12:52:07.252 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:52:07.296 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:52:07.563 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:52:07.563 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:52:07.563 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:52:30.500 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:52:30.550 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:52:30.748 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:52:30.749 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:52:30.749 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:52:31.159 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 12:52:31.410 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 253.8593ms
+2026-03-15 12:52:31.425 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 12:52:31.585 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 160.3638ms
+2026-03-15 12:52:31.654 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 12:52:31.659 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 12:52:31.660 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 12:52:31.663 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 3.0347ms
+2026-03-15 12:52:31.664 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 12:52:31.688 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 32.3691ms
+2026-03-15 12:52:31.688 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 12:52:31.691 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 36.2907ms
+2026-03-15 12:52:31.692 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 12:52:31.693 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 12:52:31.694 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 2.2655ms
+2026-03-15 12:52:31.694 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 1.6704ms
+2026-03-15 12:52:31.734 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 46.5506ms
+2026-03-15 12:52:31.819 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 154.6484ms
+2026-03-15 12:52:32.288 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 12:52:32.307 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 12:52:32.317 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 28.4991ms
+2026-03-15 12:53:04.785 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:53:04.847 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:53:05.118 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:53:05.118 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:53:05.118 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:53:06.790 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 12:53:07.062 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 277.5582ms
+2026-03-15 12:53:07.202 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 12:53:07.521 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 318.6404ms
+2026-03-15 12:53:07.676 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 12:53:07.711 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 12:53:07.717 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 12:53:07.719 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 12:53:07.740 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 23.0419ms
+2026-03-15 12:53:07.741 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 12:53:07.742 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 30.6217ms
+2026-03-15 12:53:07.742 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 12:53:07.743 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 0.9142ms
+2026-03-15 12:53:07.743 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 24.1195ms
+2026-03-15 12:53:07.743 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 12:53:07.758 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 81.5803ms
+2026-03-15 12:53:07.774 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 32.9775ms
+2026-03-15 12:53:07.832 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 88.5119ms
+2026-03-15 12:53:08.850 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 12:53:09.039 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 188.792ms
+2026-03-15 12:56:04.527 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 12:56:04.579 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 12:56:04.714 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 12:56:04.754 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 12:56:04.755 -07:00 [INF] Hosting environment: Development
+2026-03-15 12:56:04.755 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 12:56:04.987 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 273.3208ms
+2026-03-15 12:56:05.026 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 12:56:05.032 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 12:56:05.033 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 12:56:05.033 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 12:56:05.033 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 12:56:05.035 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.7308ms
+2026-03-15 12:56:05.037 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 12:56:05.054 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 28.073ms
+2026-03-15 12:56:05.054 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 20.7019ms
+2026-03-15 12:56:05.054 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 12:56:05.059 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 26.3545ms
+2026-03-15 12:56:05.064 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 31.7845ms
+2026-03-15 12:56:05.104 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 50.1305ms
+2026-03-15 12:56:05.165 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 127.8187ms
+2026-03-15 12:56:05.552 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 12:56:05.596 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 12:56:05.605 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 52.5378ms
+2026-03-15 13:02:28.581 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:02:28.637 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:02:28.784 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:02:28.784 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:02:28.784 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:02:29.168 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:02:29.482 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 315.0703ms
+2026-03-15 13:02:29.583 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:02:29.587 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:02:29.591 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:02:29.596 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:02:29.641 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 54.0251ms
+2026-03-15 13:02:29.642 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 57.8156ms
+2026-03-15 13:02:29.642 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 45.9569ms
+2026-03-15 13:02:29.665 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 74.232ms
+2026-03-15 13:02:29.822 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:02:29.823 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.2698ms
+2026-03-15 13:02:29.831 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:02:29.836 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:02:29.851 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 15.72ms
+2026-03-15 13:02:29.891 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.509ms
+2026-03-15 13:02:30.607 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:02:30.623 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 13:02:30.630 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 22.6009ms
+2026-03-15 13:05:38.106 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:05:38.188 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:05:38.510 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:05:38.510 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:05:38.510 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:05:40.125 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 13:05:40.537 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 440.079ms
+2026-03-15 13:05:40.591 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:05:40.752 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 161.0903ms
+2026-03-15 13:05:40.896 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:05:40.926 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:05:40.927 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 0.8019ms
+2026-03-15 13:05:40.927 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:05:40.989 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:05:40.927 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:05:40.926 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:05:41.013 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:05:41.034 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 108.0623ms
+2026-03-15 13:05:41.034 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 85.1797ms
+2026-03-15 13:05:41.039 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 111.6937ms
+2026-03-15 13:05:41.075 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 61.5555ms
+2026-03-15 13:05:41.101 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 204.8183ms
+2026-03-15 13:05:41.245 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 318.3864ms
+2026-03-15 13:05:41.817 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:05:41.846 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 13:05:41.857 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 43.7027ms
+2026-03-15 13:06:04.421 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:06:04.482 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:06:04.725 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:06:04.726 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:06:04.726 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:06:06.117 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 13:06:06.401 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 299.7958ms
+2026-03-15 13:06:06.405 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:06:06.546 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 139.341ms
+2026-03-15 13:06:06.643 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:06:06.643 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:06:06.644 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:06:06.646 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.828ms
+2026-03-15 13:06:06.651 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:06:06.653 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:06:06.653 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:06:06.686 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:06:06.698 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 55.8678ms
+2026-03-15 13:06:06.699 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 46.1982ms
+2026-03-15 13:06:06.699 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 55.4263ms
+2026-03-15 13:06:06.702 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 49.6016ms
+2026-03-15 13:06:06.707 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 55.6752ms
+2026-03-15 13:06:06.879 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 192.398ms
+2026-03-15 13:06:07.255 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:06:07.277 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 13:06:07.287 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 31.8998ms
+2026-03-15 13:10:29.416 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:10:29.461 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:10:29.598 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:10:29.598 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:10:29.598 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:10:29.950 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 13:10:30.106 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 159.0474ms
+2026-03-15 13:10:30.106 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:10:30.196 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 89.5502ms
+2026-03-15 13:10:30.243 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:10:30.251 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:10:30.254 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:10:30.256 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:10:30.257 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:10:30.258 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:10:30.266 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 7.7041ms
+2026-03-15 13:10:30.266 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:10:30.268 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 11.5557ms
+2026-03-15 13:10:30.268 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 16.7786ms
+2026-03-15 13:10:30.273 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 17.1321ms
+2026-03-15 13:10:30.274 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 31.5624ms
+2026-03-15 13:10:30.298 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 44.025ms
+2026-03-15 13:10:30.340 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.8633ms
+2026-03-15 13:10:30.666 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:10:30.675 -07:00 [ERR] An unhandled exception has occurred while executing the request.
+Swashbuckle.AspNetCore.SwaggerGen.SwaggerGeneratorException: Ambiguous HTTP method for action - University.API.Controllers.CourseController.GetAll (University.API). Actions require an explicit HttpMethod binding for Swagger/OpenAPI 3.0
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.PrepareGenerateOperation(IGrouping`2 group)
+   at System.Linq.Enumerable.SelectEnumerableIterator`2.MoveNext()
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GenerateOperationsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository, Func`4 operationsGenerator)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GeneratePathsAsync(OpenApiDocument document, IEnumerable`1 apiDescriptions, SchemaRepository schemaRepository)
+   at Swashbuckle.AspNetCore.SwaggerGen.SwaggerGenerator.GetSwaggerAsync(String documentName, String host, String basePath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-03-15 13:10:30.698 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 500 null text/plain; charset=utf-8 32.451ms
+2026-03-15 13:19:04.489 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:19:04.548 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:19:04.635 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:19:04.728 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:19:04.728 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:19:04.728 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:19:04.903 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 269.0805ms
+2026-03-15 13:19:04.982 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:19:04.982 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:19:04.982 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:19:04.983 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:19:05.000 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 17.1117ms
+2026-03-15 13:19:05.000 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 16.2729ms
+2026-03-15 13:19:05.000 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 17.2866ms
+2026-03-15 13:19:05.003 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 20.3ms
+2026-03-15 13:19:05.012 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:19:05.013 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 0.9887ms
+2026-03-15 13:19:05.029 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:19:05.034 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:19:05.044 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 9.4646ms
+2026-03-15 13:19:05.069 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.6834ms
+2026-03-15 13:19:05.515 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:19:05.553 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 37.3134ms
+2026-03-15 13:19:27.251 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/api/Course - null null
+2026-03-15 13:19:27.264 -07:00 [INF] Executing endpoint 'University.API.Controllers.CourseController.GetAll (University.API)'
+2026-03-15 13:19:27.308 -07:00 [INF] Route matched with {action = "GetAll", controller = "Course"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse GetAll() on controller University.API.Controllers.CourseController (University.API).
+2026-03-15 13:19:29.678 -07:00 [INF] Executed DbCommand (111ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[CourseId], [c].[Credit], [c].[Name]
+FROM [Course] AS [c]
+2026-03-15 13:19:29.734 -07:00 [INF] Queried All Courses
+2026-03-15 13:19:29.735 -07:00 [INF] Queried all courses
+2026-03-15 13:19:29.746 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:19:29.773 -07:00 [INF] Executed action University.API.Controllers.CourseController.GetAll (University.API) in 2457.5721ms
+2026-03-15 13:19:29.773 -07:00 [INF] Executed endpoint 'University.API.Controllers.CourseController.GetAll (University.API)'
+2026-03-15 13:19:29.786 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/api/Course - 200 null application/json; charset=utf-8 2534.5123ms
+2026-03-15 13:24:10.999 -07:00 [INF] Request starting HTTP/2 POST https://localhost:7217/api/Course - application/json 33
+2026-03-15 13:24:11.001 -07:00 [INF] Executing endpoint 'University.API.Controllers.CourseController.Create (University.API)'
+2026-03-15 13:24:11.010 -07:00 [INF] Route matched with {action = "Create", controller = "Course"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Create(University.Core.Forms.CreateCourseForm) on controller University.API.Controllers.CourseController (University.API).
+2026-03-15 13:24:11.228 -07:00 [INF] Executed DbCommand (27ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Course] ([Credit], [Name])
+OUTPUT INSERTED.[CourseId]
+VALUES (@p0, @p1);
+2026-03-15 13:24:11.251 -07:00 [INF] Course Created
+2026-03-15 13:24:11.251 -07:00 [INF] Course created
+2026-03-15 13:24:11.252 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:24:11.262 -07:00 [INF] Executed action University.API.Controllers.CourseController.Create (University.API) in 252.3414ms
+2026-03-15 13:24:11.262 -07:00 [INF] Executed endpoint 'University.API.Controllers.CourseController.Create (University.API)'
+2026-03-15 13:24:11.263 -07:00 [INF] Request finished HTTP/2 POST https://localhost:7217/api/Course - 200 null application/json; charset=utf-8 263.8935ms
+2026-03-15 13:26:43.834 -07:00 [INF] Request starting HTTP/2 PUT https://localhost:7217/api/Course/6 - application/json 37
+2026-03-15 13:26:43.835 -07:00 [INF] Executing endpoint 'University.API.Controllers.CourseController.Update (University.API)'
+2026-03-15 13:26:43.840 -07:00 [INF] Route matched with {action = "Update", controller = "Course"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Update(Int32, University.Core.Forms.UpdateCourseForm) on controller University.API.Controllers.CourseController (University.API).
+2026-03-15 13:26:44.080 -07:00 [INF] Executed DbCommand (8ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[CourseId], [c].[Credit], [c].[Name]
+FROM [Course] AS [c]
+WHERE [c].[CourseId] = @__p_0
+2026-03-15 13:26:44.095 -07:00 [INF] Executed DbCommand (11ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Course] SET [Credit] = @p0, [Name] = @p1
+OUTPUT 1
+WHERE [CourseId] = @p2;
+2026-03-15 13:26:44.096 -07:00 [INF] Updated Course with id 6
+2026-03-15 13:26:44.096 -07:00 [INF] Updated course with id: 6
+2026-03-15 13:26:44.096 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:26:44.096 -07:00 [INF] Executed action University.API.Controllers.CourseController.Update (University.API) in 255.6351ms
+2026-03-15 13:26:44.096 -07:00 [INF] Executed endpoint 'University.API.Controllers.CourseController.Update (University.API)'
+2026-03-15 13:26:44.097 -07:00 [INF] Request finished HTTP/2 PUT https://localhost:7217/api/Course/6 - 200 null application/json; charset=utf-8 262.7984ms
+2026-03-15 13:27:12.053 -07:00 [INF] Request starting HTTP/2 DELETE https://localhost:7217/api/Course/6 - null null
+2026-03-15 13:27:12.053 -07:00 [INF] Executing endpoint 'University.API.Controllers.CourseController.Delete (University.API)'
+2026-03-15 13:27:12.055 -07:00 [INF] Route matched with {action = "Delete", controller = "Course"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Delete(Int32) on controller University.API.Controllers.CourseController (University.API).
+2026-03-15 13:27:12.064 -07:00 [INF] Executed DbCommand (2ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[CourseId], [c].[Credit], [c].[Name]
+FROM [Course] AS [c]
+WHERE [c].[CourseId] = @__p_0
+2026-03-15 13:27:12.079 -07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [Course]
+OUTPUT 1
+WHERE [CourseId] = @p0;
+2026-03-15 13:27:12.082 -07:00 [INF] Course with id 6 Deleted
+2026-03-15 13:27:12.082 -07:00 [INF] Course deleted with id: 6
+2026-03-15 13:27:12.082 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:27:12.082 -07:00 [INF] Executed action University.API.Controllers.CourseController.Delete (University.API) in 27.0749ms
+2026-03-15 13:27:12.083 -07:00 [INF] Executed endpoint 'University.API.Controllers.CourseController.Delete (University.API)'
+2026-03-15 13:27:12.083 -07:00 [INF] Request finished HTTP/2 DELETE https://localhost:7217/api/Course/6 - 200 null application/json; charset=utf-8 30.1258ms
+2026-03-15 13:27:51.255 -07:00 [INF] Request starting HTTP/2 POST https://localhost:7217/api/Student - application/json 51
+2026-03-15 13:27:51.255 -07:00 [INF] Executing endpoint 'University.API.Controllers.StudentController.Create (University.API)'
+2026-03-15 13:27:51.258 -07:00 [INF] Route matched with {action = "Create", controller = "Student"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Create(University.Core.Forms.CreateStudentForm) on controller University.API.Controllers.StudentController (University.API).
+2026-03-15 13:27:51.287 -07:00 [INF] Executed DbCommand (6ms) [Parameters=[@__email_0='?' (Size = 450)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Email], [s].[Name]
+FROM [Student] AS [s]
+WHERE [s].[Email] = @__email_0
+2026-03-15 13:27:51.299 -07:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Student] ([Email], [Name])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1);
+2026-03-15 13:27:51.303 -07:00 [INF] Student created
+2026-03-15 13:27:51.303 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:27:51.303 -07:00 [INF] Executed action University.API.Controllers.StudentController.Create (University.API) in 45.328ms
+2026-03-15 13:27:51.303 -07:00 [INF] Executed endpoint 'University.API.Controllers.StudentController.Create (University.API)'
+2026-03-15 13:27:51.304 -07:00 [INF] Request finished HTTP/2 POST https://localhost:7217/api/Student - 200 null application/json; charset=utf-8 48.8209ms
+2026-03-15 13:28:18.144 -07:00 [INF] Request starting HTTP/2 PUT https://localhost:7217/api/Student/7 - application/json 53
+2026-03-15 13:28:18.145 -07:00 [INF] Executing endpoint 'University.API.Controllers.StudentController.Update (University.API)'
+2026-03-15 13:28:18.148 -07:00 [INF] Route matched with {action = "Update", controller = "Student"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Update(Int32, University.Core.Forms.UpdateStudentForm) on controller University.API.Controllers.StudentController (University.API).
+2026-03-15 13:28:18.177 -07:00 [INF] Executed DbCommand (7ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Email], [s].[Name]
+FROM [Student] AS [s]
+WHERE [s].[Id] = @__p_0
+2026-03-15 13:28:18.194 -07:00 [INF] Executed DbCommand (4ms) [Parameters=[@__email_0='?' (Size = 450), @__id_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Email], [s].[Name]
+FROM [Student] AS [s]
+WHERE [s].[Email] = @__email_0 AND [s].[Id] <> @__id_1
+2026-03-15 13:28:18.223 -07:00 [INF] Executed DbCommand (13ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 450), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Student] SET [Email] = @p0, [Name] = @p1
+OUTPUT 1
+WHERE [Id] = @p2;
+2026-03-15 13:28:18.223 -07:00 [INF] Update Student Withe Id:7
+2026-03-15 13:28:18.223 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:28:18.224 -07:00 [INF] Executed action University.API.Controllers.StudentController.Update (University.API) in 75.3114ms
+2026-03-15 13:28:18.224 -07:00 [INF] Executed endpoint 'University.API.Controllers.StudentController.Update (University.API)'
+2026-03-15 13:28:18.224 -07:00 [INF] Request finished HTTP/2 PUT https://localhost:7217/api/Student/7 - 200 null application/json; charset=utf-8 79.4606ms
+2026-03-15 13:28:34.890 -07:00 [INF] Request starting HTTP/2 DELETE https://localhost:7217/api/Student/7 - null null
+2026-03-15 13:28:34.890 -07:00 [INF] Executing endpoint 'University.API.Controllers.StudentController.Delete (University.API)'
+2026-03-15 13:28:34.892 -07:00 [INF] Route matched with {action = "Delete", controller = "Student"}. Executing controller action with signature AutoWrapper.Wrappers.ApiResponse Delete(Int32) on controller University.API.Controllers.StudentController (University.API).
+2026-03-15 13:28:34.898 -07:00 [INF] Executed DbCommand (3ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Email], [s].[Name]
+FROM [Student] AS [s]
+WHERE [s].[Id] = @__p_0
+2026-03-15 13:28:34.907 -07:00 [INF] Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [Student]
+OUTPUT 1
+WHERE [Id] = @p0;
+2026-03-15 13:28:34.907 -07:00 [INF] Student Deleted With ID:7
+2026-03-15 13:28:34.908 -07:00 [INF] Executing ObjectResult, writing value of type 'AutoWrapper.Wrappers.ApiResponse'.
+2026-03-15 13:28:34.908 -07:00 [INF] Executed action University.API.Controllers.StudentController.Delete (University.API) in 15.8292ms
+2026-03-15 13:28:34.908 -07:00 [INF] Executed endpoint 'University.API.Controllers.StudentController.Delete (University.API)'
+2026-03-15 13:28:34.908 -07:00 [INF] Request finished HTTP/2 DELETE https://localhost:7217/api/Student/7 - 200 null application/json; charset=utf-8 18.3862ms
+2026-03-15 13:29:07.516 -07:00 [INF] Now listening on: https://localhost:7217
+2026-03-15 13:29:07.578 -07:00 [INF] Now listening on: http://localhost:5294
+2026-03-15 13:29:08.334 -07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 13:29:08.335 -07:00 [INF] Hosting environment: Development
+2026-03-15 13:29:08.335 -07:00 [INF] Content root path: C:\Assignment4\MyDataBase2025\University.API
+2026-03-15 13:29:09.574 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger - null null
+2026-03-15 13:29:09.746 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger - 301 0 null 174.4916ms
+2026-03-15 13:29:09.848 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.html - null null
+2026-03-15 13:29:10.020 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.html - 304 null null 171.1346ms
+2026-03-15 13:29:10.188 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 13:29:10.202 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.css - null null
+2026-03-15 13:29:10.204 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - null null
+2026-03-15 13:29:10.204 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - null null
+2026-03-15 13:29:10.218 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 13:29:10.225 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.css - 304 null null 23.1656ms
+2026-03-15 13:29:10.225 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-standalone-preset.js - 304 null null 6.8824ms
+2026-03-15 13:29:10.225 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/index.js - null null
+2026-03-15 13:29:10.226 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/_vs/browserLink - null null
+2026-03-15 13:29:10.226 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/index.js - 304 null null 1.1758ms
+2026-03-15 13:29:10.228 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui-bundle.js - 304 null null 23.3794ms
+2026-03-15 13:29:10.225 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/swagger-ui.css - 304 null null 21.141ms
+2026-03-15 13:29:10.229 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 36.367ms
+2026-03-15 13:29:10.435 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/_vs/browserLink - 200 null text/javascript; charset=UTF-8 209.8691ms
+2026-03-15 13:29:10.956 -07:00 [INF] Request starting HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - null null
+2026-03-15 13:29:11.072 -07:00 [INF] Request finished HTTP/2 GET https://localhost:7217/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 115.0195ms

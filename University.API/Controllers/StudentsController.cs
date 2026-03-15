@@ -15,10 +15,11 @@ namespace University.API.Controllers
     public class StudentController : ControllerBase
     {
         private readonly IStudentService _studentService;
-
-        public StudentController(IStudentService studentService)
+        private readonly ILogger<StudentController> _logger;
+        public StudentController(IStudentService studentService, ILogger<StudentController> logger)
         {
             _studentService = studentService;
+            _logger = logger;
         }
 
         [HttpGet]
@@ -27,6 +28,7 @@ namespace University.API.Controllers
         public ApiResponse GetAll()
         {
             var dto = _studentService.GetAll();
+            _logger.LogInformation("Queried all Students");
             return new ApiResponse(dto);
         }
 
@@ -37,6 +39,7 @@ namespace University.API.Controllers
         public ApiResponse GetById(int id)
         {
             var dto = _studentService.GetById(id);
+            _logger.LogInformation($"Queried Student with id: {id}");
             return new ApiResponse(dto);
         }
 
@@ -47,6 +50,7 @@ namespace University.API.Controllers
         public ApiResponse Create([FromBody] CreateStudentForm form)
         {
             _studentService.Create(form);
+            _logger.LogInformation("Student created");
             return new ApiResponse(HttpStatusCode.Created);
         }
 
@@ -58,6 +62,7 @@ namespace University.API.Controllers
         public ApiResponse Update(int id, [FromBody] UpdateStudentForm form)
         {
             _studentService.Update(id, form);
+            _logger.LogInformation($"Update Student Withe Id:{id}");
             return new ApiResponse(HttpStatusCode.OK);
         }
 
@@ -68,6 +73,7 @@ namespace University.API.Controllers
         public ApiResponse Delete(int id)
         {
             _studentService.Delete(id);
+            _logger.LogInformation($"Student Deleted With ID:{id}");
             return new ApiResponse(HttpStatusCode.OK);
         }
     }

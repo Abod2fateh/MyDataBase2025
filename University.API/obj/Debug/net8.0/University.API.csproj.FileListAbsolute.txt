@@ -357,3 +357,17 @@ C:\Assignment4\MyDataBase2025\University.API\obj\Debug\net8.0\refint\University.
 C:\Assignment4\MyDataBase2025\University.API\obj\Debug\net8.0\University.API.pdb
 C:\Assignment4\MyDataBase2025\University.API\obj\Debug\net8.0\University.API.genruntimeconfig.cache
 C:\Assignment4\MyDataBase2025\University.API\obj\Debug\net8.0\ref\University.API.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Microsoft.Extensions.Diagnostics.Abstractions.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.AspNetCore.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Extensions.Hosting.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Extensions.Logging.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Formatting.Compact.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Settings.Configuration.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Sinks.Console.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Sinks.Debug.dll
+C:\Assignment4\MyDataBase2025\University.API\bin\Debug\net8.0\Serilog.Sinks.File.dll

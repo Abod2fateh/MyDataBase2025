@@ -7,11 +7,25 @@
 namespace University.Data.Migrations
 {
     /// <inheritdoc />
-    public partial class ass : Migration
+    public partial class initialcreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.CreateTable(
+                name: "Course",
+                columns: table => new
+                {
+                    CourseId = table.Column<int>(type: "int", nullable: false)
+                        .Annotation("SqlServer:Identity", "1, 1"),
+                    Name = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    Credit = table.Column<int>(type: "int", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Course", x => x.CourseId);
+                });
+
             migrationBuilder.CreateTable(
                 name: "Student",
                 columns: table => new
@@ -24,6 +38,18 @@ namespace University.Data.Migrations
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Student", x => x.Id);
+                });
+
+            migrationBuilder.InsertData(
+                table: "Course",
+                columns: new[] { "CourseId", "Credit", "Name" },
+                values: new object[,]
+                {
+                    { 1, 1, "C#" },
+                    { 2, 5, "Sql" },
+                    { 3, 6, "Entity" },
+                    { 4, 8, "Api" },
+                    { 5, 4, "OOP" }
                 });
 
             migrationBuilder.InsertData(
@@ -49,6 +75,9 @@ namespace University.Data.Migrations
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.DropTable(
+                name: "Course");
+
             migrationBuilder.DropTable(
                 name: "Student");
         }
